@@ -1,0 +1,11 @@
+ticket_id,customer_name,issue_type,priority,status,created_date
+1,Kristine Harris,you,High,Open,2024-01-14
+2,Joseph Wong,prepare,Medium,Open,2023-06-03
+3,Kenneth Hall,ago,Low,Closed,2023-11-10
+4,Dawn Winters,now,Medium,Open,2025-11-13
+5,Charlotte Mullins,key,Low,Closed,2025-07-19
+6,Joshua Patel,language,High,Pending,2026-02-18
+7,Nicole Simmons,else,Medium,Closed,2024-05-26
+8,Angela Baxter,eat,High,Completed,2023-09-02
+9,Haley Salas,option,Medium,Completed,2023-04-26
+10,Devin Riddle,expert,High,Pending,2025-02-27
